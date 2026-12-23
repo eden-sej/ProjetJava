@@ -1,8 +1,3 @@
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Bienvenue dans ProjetJava !");
-    }
-}
 import java.util.Scanner;
 // Classe principale du programme ProjetJava
 public class Main {
